@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+__pycache__
+*.pyc
+.vscode
+.DS_Store
+*.pkl
+*.csv
+*.zip
+*.tar.gz
+frontend/dist
+backend/*.pkl
+marketing_model.pkl
+marketing_campaign_dataset.csv
